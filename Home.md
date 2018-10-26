@@ -6,4 +6,4 @@
 #kafka
 #es
 
-> [page2](https://github.com/wolfclub/study_plan.wiki.git)
+> [page2](https://github.com/wolfclub/study_plan/wiki/2)
